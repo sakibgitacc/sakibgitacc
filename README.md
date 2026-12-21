@@ -1,6 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Sakib%20Attar&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SDE%20Intern%20%40%20Jio%20Platforms%20%7C%20Full-Stack%2C%20Android%20%26%20GenAI&descAlignY=58&descSize=18" width="100%" />
+# Hi, I'm Sakib Attar 👋
+
+### SDE Intern @ Jio Platforms Limited • Full-Stack, Android & GenAI Developer
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=680&lines=SDE+Intern+%40+Jio+Platforms+(MobiLock);Full-Stack+%7C+Android+(Java)+%7C+GenAI+(RAG+%26+Groq);Building+production-ready+web+%26+mobile+systems;Open-Source+Creator+%7C+MIT+AOE+Pune" alt="Typing SVG" />
+</a>
 
 <p>
   <a href="https://www.linkedin.com/in/sakibattar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -21,9 +27,20 @@ I'm **Sakib Attar**, a Computer Engineering student at **MIT Academy of Engineer
 
 ## 🔭 Currently Working On / Learning
 
-- **Building:** **MobiLock** at Jio Platforms — device-locking and payment-compliance workflows using Java, Android SDK, and Node.js.
-- **Shipping:** **PropAssist AI** — multilingual (English, Hindi, Gujarati) AI real estate platform with Razorpay escrow & Jitsi consultations.
-- **Learning:** Advanced **RAG architectures**, **Multi-Agent orchestration (Groq)**, and **DSA in Java**.
+- 🏢 **Building:** **MobiLock** at Jio Platforms — device-locking and payment-compliance workflows using Java, Android SDK, and Node.js.
+- 🚀 **Shipping:** **PropAssist AI** — multilingual (English, Hindi, Gujarati) AI real estate platform with Razorpay escrow & Jitsi consultations.
+- 🧠 **Learning:** Advanced **RAG architectures**, **Multi-Agent orchestration (Groq)**, and **DSA in Java**.
+
+---
+
+## 💼 Experience
+
+| Role | Company | Duration | Key Contributions & Tech |
+| :--- | :--- | :--- | :--- |
+| **SDE Intern** | **Jio Platforms Limited**<br><sub>Navi Mumbai</sub> | *Present* | Building **MobiLock** (device-locking & payment compliance) using **Java, Android SDK, Node.js, REST APIs, and AI/ML**. |
+| **Web Development Intern** | **TejStarter**<br><sub>Sangli</sub> | *May 2025 – Jul 2025* | Developed full-stack web features with **React, Firebase, Node.js, WebSocket**, and managed cloud deployments (**Vercel, Netlify, Render, AWS**). |
+| **Cybersecurity Virtual Intern** | **Cisco** | *Jun 2025 – Aug 2025* | Completed enterprise network security, threat analysis, and cybersecurity fundamentals. |
+| **Ethical Hacking Intern** | **Bits Techno**<br><sub>Kolhapur</sub> | *May 2022 – Jul 2022* | Worked on network security assessments and penetration testing basics. |
 
 ---
 
@@ -32,6 +49,13 @@ I'm **Sakib Attar**, a Computer Engineering student at **MIT Academy of Engineer
 <div align="center">
   <img src="https://skillicons.dev/icons?i=java,js,python,php,react,nodejs,express,mongodb,mysql,postgres,firebase,supabase,prisma,fastapi,sqlite,tailwind,tensorflow,androidstudio,git,github,vercel,aws&perline=11" alt="Tech Stack" />
 </div>
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages & Core** | Java, JavaScript, Python, PHP · OOP, DSA, OS, DBMS, CN, System Design |
+| **Full-Stack & DB** | React.js, Node.js, Express, FastAPI, Prisma ORM, PostgreSQL, MongoDB, MySQL, Firebase, TailwindCSS |
+| **Android & Real-Time** | Android SDK (Java), Offline SMS Systems, Socket.IO, WebSocket, Firebase Realtime DB |
+| **AI / ML / GenAI** | Groq LLM, RAG, Multi-Agent AI, STT/TTS, TensorFlow, DenseNet, MobileNetV2, Grad-CAM |
 
 ---
 
@@ -83,14 +107,6 @@ I'm **Sakib Attar**, a Computer Engineering student at **MIT Academy of Engineer
 
 ---
 
-## 💼 Experience
-
-- **SDE Intern** — **Jio Platforms Limited**, Navi Mumbai *(Present)*: MobiLock (device-locking & payment compliance), Java, Android SDK, Node.js, REST APIs, AI/ML.
-- **Web Development Intern** — **TejStarter**, Sangli *(May 2025 – Jul 2025)*: React, Firebase, Node.js, WebSocket, cloud deployments.
-- **Cybersecurity Virtual Intern** — **Cisco** *(Jun 2025 – Aug 2025)* & **Ethical Hacking Intern** — **Bits Techno** *(May 2022 – Jul 2022)*.
-
----
-
 <details>
 <summary>🎓 <b>Education & Achievements</b></summary>
 
@@ -112,11 +128,13 @@ I'm **Sakib Attar**, a Computer Engineering student at **MIT Academy of Engineer
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=sakibgitacc&show_icons=true&theme=transparent&hide_border=true&count_private=true" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakibgitacc&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
+  <br/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sakibgitacc&theme=transparent&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
@@ -124,5 +142,5 @@ I'm **Sakib Attar**, a Computer Engineering student at **MIT Academy of Engineer
 ## 🤝 Let's Connect
 
 <div align="center">
-  📧 <b>sakib.attar.tech@gmail.com</b> · 🌐 <a href="https://sakib-portfolio-rho.vercel.app">Portfolio</a> · 💼 <a href="https://www.linkedin.com/in/sakibattar">LinkedIn</a> · 🐙 <a href="https://github.com/sakibgitacc">GitHub</a>
+  📧 <b>sakib.attar.tech@gmail.com</b> · 📱 <b>+91 8530493687</b> · 🌐 <a href="https://sakib-portfolio-rho.vercel.app">Portfolio</a> · 💼 <a href="https://www.linkedin.com/in/sakibattar">LinkedIn</a> · 🐙 <a href="https://github.com/sakibgitacc">GitHub</a>
 </div>
